@@ -49,6 +49,9 @@ jobs:
           theme_v6_text = Path("theme-moalem-jotun-riyadh-premium-v6.xml").read_text(encoding="utf-8")
           assert "0541330625" in theme_text, "Correct phone missing from V5"
           assert "0539729433" not in theme_text, "Wrong project's phone found in V5"
+          theme_v6_text = Path("theme-moalem-jotun-riyadh-premium-v6.xml").read_text(encoding="utf-8")
+          assert "0541330625" in theme_v6_text, "Correct phone missing from V6"
+          assert "0539729433" not in theme_v6_text, "Wrong project's phone found in V6"
           print(f"Takeout Atom entries: {len(entries)}; populated: {populated}")
           print(f"Takeout theme: {len(layout.findall('.//{*}widget'))} widgets, {len(layout.findall('.//{*}section'))} sections")
           print(f"Premium V5 XML: valid; {len(premium.findall('.//{*}widget'))} widgets, {len(premium.findall('.//{*}section'))} sections")
@@ -62,5 +65,6 @@ jobs:
           path: |
             extracted/
             extracted-file-list.txt
+            extracted/Takeout/Blogger/Blogs/مقاول بوية جوتن بالرياض/feed.atom
           if-no-files-found: error
           retention-days: 7
