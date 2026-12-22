@@ -2702,11 +2702,11 @@ nav[role=navigation] li a:hover,nav[role=navigation] li.selected a{background:va
 .post-body a{color:#946d20}
 .widget-title{color:var(--mj-navy);font-weight:800}
 footer,.footer{color:#eaf0f6}
-.mj-floating{position:fixed;z-index:9999;bottom:16px;left:14px;display:flex;flex-direction:column;gap:9px}
+.mj-floating{position:fixed!important;z-index:99999;right:max(12px,env(safe-area-inset-right));left:auto!important;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:9px;max-width:calc(100vw - 24px);pointer-events:auto;direction:ltr}
 .mj-float-link{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;text-decoration:none!important;font-size:23px;font-weight:900;box-shadow:0 5px 18px rgba(0,0,0,.22)}
 .mj-float-call{background:#17385b}.mj-float-wa{background:#159b59}
 @media(min-width:760px){.mj-service-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.mj-service{min-height:128px}}
-@media(max-width:600px){.centered{padding:0 12px}.centered-top{padding:12px 0 10px}.header-widget{min-height:88px}.mj-hero{margin:16px auto 22px;border-radius:15px;padding:25px 20px}.mj-actions{flex-direction:column}.mj-btn{width:100%;box-sizing:border-box}nav[role=navigation] ul{gap:2px;padding:6px}nav[role=navigation] li a{padding:8px 10px;font-size:13px}.post-outer-container{padding:14px}.mj-floating{bottom:12px;left:10px}.mj-float-link{width:49px;height:49px}}
+@media(max-width:600px){.centered{padding:0 12px}.centered-top{padding:12px 0 10px}.header-widget{min-height:88px}.mj-hero{margin:16px auto 22px;border-radius:15px;padding:25px 20px}.mj-actions{flex-direction:column}.mj-btn{width:100%;box-sizing:border-box}nav[role=navigation] ul{gap:2px;padding:6px}nav[role=navigation] li a{padding:8px 10px;font-size:13px}.post-outer-container{padding:14px}.mj-floating{right:max(10px,env(safe-area-inset-right));left:auto!important;bottom:calc(12px + env(safe-area-inset-bottom))}.mj-float-link{width:49px;height:49px}}
 
 ]]></b:skin>
 
