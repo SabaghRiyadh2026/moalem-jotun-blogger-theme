@@ -23,6 +23,35 @@ jobs:
           echo "Images: $(find extracted -type f | grep -Eic '\.(jpg|jpeg|png|webp|gif)$' || true)"
           echo "Blog exports:"
           find extracted -type f | grep -E 'feed\.atom|settings\.csv|theme-layouts\.xml|\.html$' || true
+      - name: Validate Blogger exports and premium theme
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          import html, re
+          root = Path("extracted/Takeout/Blogger/Blogs/مقاول بوية جوتن بالرياض")
+          feed = ET.parse(root / "feed.atom").getroot()
+          layout = ET.parse(root / "theme-layouts.xml").getroot()
+          premium = ET.parse("theme-moalem-jotun-riyadh-premium-v5.xml").getroot()
+          ns = {"a": "http://www.w3.org/2005/Atom"}
+          entries = feed.findall("a:entry", ns)
+          populated = 0
+          images = set()
+          for entry in entries:
+              content = entry.find("a:content", ns)
+              raw = "".join(content.itertext()) if content is not None else ""
+              body = html.unescape(raw)
+              if body.strip():
+                  populated += 1
+              images.update(re.findall(r"/([^/\\\"']+\\.(?:jpg|jpeg|png|webp|gif))(?:[?\\\"']|$)", body, re.I))
+          theme_text = Path("theme-moalem-jotun-riyadh-premium-v5.xml").read_text(encoding="utf-8")
+          assert "0541330625" in theme_text, "Correct phone missing from V5"
+          assert "0539729433" not in theme_text, "Wrong project's phone found in V5"
+          print(f"Takeout Atom entries: {len(entries)}; populated: {populated}")
+          print(f"Takeout theme: {len(layout.findall('.//{*}widget'))} widgets, {len(layout.findall('.//{*}section'))} sections")
+          print(f"Premium V5 XML: valid; {len(premium.findall('.//{*}widget'))} widgets, {len(premium.findall('.//{*}section'))} sections")
+          print(f"Image filenames referenced in posts: {len(images)}")
+          PY
       - name: Upload extracted backup for review
         uses: actions/upload-artifact@v4
         with:
