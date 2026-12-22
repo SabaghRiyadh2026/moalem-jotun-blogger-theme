@@ -1,0 +1,34 @@
+name: Inspect Blogger Takeout
+on:
+  push:
+    paths:
+      - ".github/workflows/inspect-takeout.yml"
+      - "takeout-20261222T154030Z-1-001.zip"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Extract Takeout archive
+        run: |
+          mkdir -p extracted
+          unzip -q "takeout-20261222T154030Z-1-001.zip" -d extracted
+          find extracted -type f | sort > extracted-file-list.txt
+          echo "Files: $(find extracted -type f | wc -l)"
+          echo "Images: $(find extracted -type f | grep -Eic '\.(jpg|jpeg|png|webp|gif)$' || true)"
+          echo "Blog exports:"
+          find extracted -type f | grep -E 'feed\.atom|settings\.csv|theme-layouts\.xml|\.html$' || true
+      - name: Upload extracted backup for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: blogger-takeout-extracted
+          path: |
+            extracted/
+            extracted-file-list.txt
+          if-no-files-found: error
+          retention-days: 7
