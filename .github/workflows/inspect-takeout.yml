@@ -33,6 +33,7 @@ jobs:
           feed = ET.parse(root / "feed.atom").getroot()
           layout = ET.parse(root / "theme-layouts.xml").getroot()
           premium = ET.parse("theme-moalem-jotun-riyadh-premium-v5.xml").getroot()
+          premium_v6 = ET.parse("theme-moalem-jotun-riyadh-premium-v6.xml").getroot()
           ns = {"a": "http://www.w3.org/2005/Atom"}
           entries = feed.findall("a:entry", ns)
           populated = 0
@@ -45,11 +46,13 @@ jobs:
                   populated += 1
               images.update(re.findall(r"/([^/\\\"']+\\.(?:jpg|jpeg|png|webp|gif))(?:[?\\\"']|$)", body, re.I))
           theme_text = Path("theme-moalem-jotun-riyadh-premium-v5.xml").read_text(encoding="utf-8")
+          theme_v6_text = Path("theme-moalem-jotun-riyadh-premium-v6.xml").read_text(encoding="utf-8")
           assert "0541330625" in theme_text, "Correct phone missing from V5"
           assert "0539729433" not in theme_text, "Wrong project's phone found in V5"
           print(f"Takeout Atom entries: {len(entries)}; populated: {populated}")
           print(f"Takeout theme: {len(layout.findall('.//{*}widget'))} widgets, {len(layout.findall('.//{*}section'))} sections")
           print(f"Premium V5 XML: valid; {len(premium.findall('.//{*}widget'))} widgets, {len(premium.findall('.//{*}section'))} sections")
+          print(f"Premium V6 XML: valid; {len(premium_v6.findall('.//{*}widget'))} widgets, {len(premium_v6.findall('.//{*}section'))} sections")
           print(f"Image filenames referenced in posts: {len(images)}")
           PY
       - name: Upload extracted backup for review
