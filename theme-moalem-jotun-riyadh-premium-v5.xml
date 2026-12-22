@@ -3228,7 +3228,7 @@ footer,.footer{background:#09172d!important;color:#eaf0f6!important;padding:25px
                     <b:section class='clearboth' id='page_list_top' name='Page List (Top)' showaddelement='false'>
                       <b:widget cond='!data:view.isPost' id='PageList1' locked='true' title='' type='PageList' visible='true'>
                         <b:widget-settings>
-                          <b:widget-setting name='pageListJson'><![CDATA[{"link1":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page_04.html","position":1,"title":"دهان فلل ومنازل بالرياض "},"link0":{"href":"http://moalem-jotun-riyadh.blogspot.com/","position":0,"title":"الصفحة الرئيسية"},"link4":{"href":"","position":4,"title":"دهان مجالس وصالات بالرياض "},"link3":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page.html","position":3,"title":"مقاول بوية جوتن بالرياض "},"link2":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page_83.html","position":2,"title":"دهانات داخلية وخارجية بالرياض "}}]]></b:widget-setting>
+                          <b:widget-setting name='pageListJson'><![CDATA[{"link1":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page_04.html","position":1,"title":"دهان فلل ومنازل بالرياض "},"link0":{"href":"https://www.moalem-jotun-riyadh.com/","position":0,"title":"الصفحة الرئيسية"},"link4":{"href":"","position":4,"title":"دهان مجالس وصالات بالرياض "},"link3":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page.html","position":3,"title":"مقاول بوية جوتن بالرياض "},"link2":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page_83.html","position":2,"title":"دهانات داخلية وخارجية بالرياض "}}]]></b:widget-setting>
                           <b:widget-setting name='homeTitle'>الصفحة الرئيسية</b:widget-setting>
                         </b:widget-settings>
                         <b:includable id='main'>
@@ -3336,10 +3336,10 @@ footer,.footer{background:#09172d!important;color:#eaf0f6!important;padding:25px
                   <h2 class='mj-section-title'>خدمات الدهانات</h2>
                   <p class='mj-section-sub'>اختر الخدمة للتعرف على تفاصيلها</p>
                   <div class='mj-service-grid'>
-                    <article class='mj-service'><a href='https://moalem-jotun-riyadh.blogspot.com/p/blog-page_04.html'><h3>دهان فلل ومنازل</h3><p>دهانات وتجديد واجهات ومساحات المنازل والفلل.</p></a></article>
-                    <article class='mj-service'><a href='https://moalem-jotun-riyadh.blogspot.com/p/blog-page_83.html'><h3>دهانات داخلية وخارجية</h3><p>تنفيذ الدهانات الداخلية والخارجية بعناية.</p></a></article>
-                    <article class='mj-service'><a href='https://moalem-jotun-riyadh.blogspot.com/p/blog-page.html'><h3>بوية جوتن</h3><p>اختيار وتنفيذ ألوان وتشطيبات جوتن.</p></a></article>
-                    <article class='mj-service'><a href='https://moalem-jotun-riyadh.blogspot.com/'><h3>دهان مجالس وصالات</h3><p>تجديد المجالس والصالات وتشطيب الجدران.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_04.html'><h3>دهان فلل ومنازل</h3><p>دهانات وتجديد واجهات ومساحات المنازل والفلل.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_83.html'><h3>دهانات داخلية وخارجية</h3><p>تنفيذ الدهانات الداخلية والخارجية بعناية.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page.html'><h3>بوية جوتن</h3><p>اختيار وتنفيذ ألوان وتشطيبات جوتن.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/'><h3>دهان مجالس وصالات</h3><p>تجديد المجالس والصالات وتشطيب الجدران.</p></a></article>
                   </div>
                 </section>
 
@@ -4170,7 +4170,7 @@ footer,.footer{background:#09172d!important;color:#eaf0f6!important;padding:25px
       <b:section class='sidebar_bottom' id='sidebar_bottom' name='Sidebar (Bottom)' preferred='yes'>
         <b:widget id='PageList2' locked='false' title='' type='PageList' visible='true'>
           <b:widget-settings>
-            <b:widget-setting name='pageListJson'><![CDATA[{"link0":{"href":"http://moalem-jotun-riyadh.blogspot.com/","position":0,"title":"الصفحة الرئيسية"},"7360573671576495587":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page_83.html","position":2,"title":"دهانات داخلية وخارجية بالرياض "},"6600490196568848202":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page_04.html","position":1,"title":"دهان فلل ومنازل بالرياض "},"5829197805705387650":{"href":"https://moalem-jotun-riyadh.blogspot.com/p/blog-page.html","position":3,"title":"مقاول بوية جوتن بالرياض "}}]]></b:widget-setting>
+            <b:widget-setting name='pageListJson'><![CDATA[{"link0":{"href":"https://www.moalem-jotun-riyadh.com/","position":0,"title":"الصفحة الرئيسية"},"7360573671576495587":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page_83.html","position":2,"title":"دهانات داخلية وخارجية بالرياض "},"6600490196568848202":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page_04.html","position":1,"title":"دهان فلل ومنازل بالرياض "},"5829197805705387650":{"href":"https://www.moalem-jotun-riyadh.com/p/blog-page.html","position":3,"title":"مقاول بوية جوتن بالرياض "}}]]></b:widget-setting>
             <b:widget-setting name='homeTitle'>الصفحة الرئيسية</b:widget-setting>
           </b:widget-settings>
           <b:includable id='main'>
