@@ -3466,7 +3466,8 @@ body {
                   </div>
                 </b:if>
                 
-            <b:if cond='data:view.isHomepage'>
+            </b:if>
+<b:if cond='data:view.isHomepage'>
 <section class='mj8-home' aria-label='خدمات مقاول بوية جوتن بالرياض'>
 <div class='mj8-hero'><div class='mj8-hero-copy'><span class='mj8-eyebrow'>خبرة في الدهانات والتشطيبات</span><h1>مقاول بوية جوتن بالرياض</h1><p>دهانات داخلية وخارجية للفلل والشقق والمجالس، وتجديد للأسطح والجدران، مع أعمال الجبس والحديد والمظلات والسواتر. نبدأ بفهم احتياج الموقع وتجهيز السطح ثم تنفيذ التشطيب المتفق عليه بعناية.</p><div class='mj8-actions'><a class='mj8-btn mj8-btn-primary' href='tel:0541330625'>اتصل الآن · 0541330625</a><a class='mj8-btn mj8-btn-secondary' href='https://wa.me/966541330625' rel='nofollow'>اطلب الخدمة عبر واتساب</a></div><div class='mj8-trustline'><span>تجهيز قبل الدهان</span><span>اختيار ألوان مناسب</span><span>مراجعة التشطيب</span></div></div><div class='mj8-hero-photo'><img src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-villa-exterior.webp' alt='تشطيب ودهان واجهة فيلا بالرياض' fetchpriority='high'/><div class='mj8-photo-caption'><strong>تشطيب متناسق</strong><span>من تحضير السطح حتى اللمسة الأخيرة</span></div></div></div>
 <div class='mj8-intro'><span class='mj8-overline'>خدمات الموقع</span><h2>حلول الدهان والتجديد والتشطيب في مكان واحد</h2><p>تصفح الأقسام حسب نوع العمل. لكل خدمة تفاصيلها ومتطلبات تنفيذها، ويتم تحديد المواد والخطوات بعد معرفة حالة الموقع والمساحة المطلوبة.</p></div>
