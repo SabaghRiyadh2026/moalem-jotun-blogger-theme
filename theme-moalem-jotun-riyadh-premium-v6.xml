@@ -2686,7 +2686,7 @@ nav[role=navigation] li a:hover,nav[role=navigation] li.selected a{background:va
 .mj-section-title{text-align:center;margin:0 auto 20px;color:var(--mj-navy);font-size:clamp(22px,3vw,30px);font-weight:900}
 .mj-section-sub{text-align:center;color:var(--mj-muted);margin:-12px auto 22px}
 .mj-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.mj-service{background:#fff;border:1px solid #e8edf2;border-radius:14px;padding:19px;box-shadow:0 5px 18px rgba(20,40,65,.045)}
+.mj-service{background:#fff;border:1px solid #e8edf2;border-radius:14px;padding:12px;box-shadow:0 5px 18px rgba(20,40,65,.045);overflow:hidden}.mj-service img{display:block;width:100%;height:150px;object-fit:cover;border-radius:10px;margin:0 0 12px}.mj-service h3{margin:0 0 6px}
 .mj-service h3{margin:0 0 6px;color:var(--mj-navy);font-size:18px}
 .mj-service p{margin:0;color:var(--mj-muted);font-size:14px}
 .mj-service a{color:inherit;text-decoration:none}
@@ -3405,10 +3405,10 @@ body {
                   <h2 class='mj-section-title'>خدمات الدهانات</h2>
                   <p class='mj-section-sub'>اختر الخدمة للتعرف على تفاصيلها</p>
                   <div class='mj-service-grid'>
-                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_04.html'><h3>دهان فلل ومنازل</h3><p>دهانات وتجديد واجهات ومساحات المنازل والفلل.</p></a></article>
-                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_83.html'><h3>دهانات داخلية وخارجية</h3><p>تنفيذ الدهانات الداخلية والخارجية بعناية.</p></a></article>
-                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page.html'><h3>بوية جوتن</h3><p>اختيار وتنفيذ ألوان وتشطيبات جوتن.</p></a></article>
-                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_12.html'><h3>دهان مجالس وصالات</h3><p>تجديد المجالس والصالات وتشطيب الجدران.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_04.html'><img alt='دهان واجهات الفلل والمنازل بالرياض' loading='lazy' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-villa-exterior.webp'/><h3>دهان فلل ومنازل</h3><p>دهانات وتجديد واجهات ومساحات المنازل والفلل.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_83.html'><img alt='دهانات داخلية وخارجية بالرياض' loading='lazy' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-interior-paint-01.jpg'/><h3>دهانات داخلية وخارجية</h3><p>تنفيذ الدهانات الداخلية والخارجية بعناية.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page.html'><img alt='أعمال دهان وتشطيب باستخدام دهانات جوتن' loading='lazy' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-paint-work.webp'/><h3>بوية جوتن</h3><p>اختيار وتنفيذ ألوان وتشطيبات جوتن.</p></a></article>
+                    <article class='mj-service'><a href='https://www.moalem-jotun-riyadh.com/p/blog-page_12.html'><img alt='دهانات المجالس والصالات' loading='lazy' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-interior-paint-02.jpg'/><h3>دهان مجالس وصالات</h3><p>تجديد المجالس والصالات وتشطيب الجدران.</p></a></article>
                   </div>
                 </section>
 
