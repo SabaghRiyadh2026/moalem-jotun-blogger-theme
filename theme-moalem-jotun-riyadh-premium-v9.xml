@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true'
+      expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale'
+      xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='#101b35' name='theme-color'/>
+  <title><data:view.title.escaped/></title>
+  <b:include data='blog' name='all-head-content'/>
+  <b:skin><![CDATA[
+:root{--navy:#101b35;--navy2:#182746;--gold:#d9b66f;--gold2:#f0d99e;--ink:#202a3a;--muted:#697386;--paper:#f7f5f0;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+.topline{background:#0b1428;color:#e8dfcb;font-size:13px}.topline .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 0;flex-wrap:wrap}
+.header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}.headrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}.brand{font-size:23px;font-weight:800;color:var(--gold2)}.brand small{display:block;color:#dce2ed;font-size:12px;font-weight:400}.callhead{background:var(--gold);color:#151d2d;border-radius:30px;padding:9px 18px;font-weight:bold}
+.navarea{background:#172541;color:#fff}.navarea .widget{margin:0}.navarea .widget-content{display:flex;gap:7px;flex-wrap:wrap;padding:9px 0}.navarea a{display:inline-block;padding:6px 12px;border-radius:20px;color:#f6f1e7;font-size:14px}.navarea a:hover{background:#293b5e;color:var(--gold2)}
+.hero{background:linear-gradient(90deg,rgba(9,18,37,.94),rgba(9,18,37,.68)),url('https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-villa-exterior.webp') center/cover no-repeat;color:#fff;padding:82px 0 76px}.hero-in{max-width:760px}.eyebrow{color:var(--gold2);letter-spacing:.3px;font-size:14px}.hero h1{font-size:clamp(29px,5vw,48px);line-height:1.45;margin:10px 0 15px;color:#fff}.hero p{font-size:17px;color:#e5e9f0;max-width:690px;margin:0 0 24px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:11px 22px;border-radius:28px;font-weight:bold}.btn.gold{background:var(--gold);color:#121c30}.btn.outline{border:1px solid #e6d3a7;color:#fff}
+.section{padding:55px 0}.section-head{text-align:center;margin:0 auto 28px;max-width:720px}.section-head span{color:#98763a;font-size:13px;font-weight:bold}.section-head h2{color:var(--navy);font-size:29px;margin:4px 0}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.service{background:#fff;border:1px solid #e9e3d6;border-radius:15px;overflow:hidden;box-shadow:0 8px 24px rgba(16,27,53,.06);transition:.2s}.service:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,27,53,.12)}.service .photo{height:170px;background:linear-gradient(135deg,#d9d4c8,#f1eee7);display:flex;align-items:center;justify-content:center;color:#6b6253;font-size:14px}.service .photo img{width:100%;height:100%;object-fit:cover}.service .copy{padding:17px}.service h3{margin:0 0 6px;color:var(--navy);font-size:18px}.service p{margin:0 0 9px;color:var(--muted);font-size:14px}.service a.more{color:#967336;font-weight:bold;font-size:14px}
+.featureband{background:var(--navy);color:#fff;padding:36px 0}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.featuregrid strong{display:block;color:var(--gold2);font-size:18px}.featuregrid span{font-size:13px;color:#d7deea}
+.content-area{padding:35px 0 55px}.mainbox{background:#fff;border:1px solid #ece7dc;border-radius:15px;padding:24px;min-height:180px}.post-title,.post-title a{color:var(--navy)}.post-body{font-size:16px;line-height:2.1}.post-body img{max-width:100%;height:auto;border-radius:10px}
+.contactband{background:#eee8db;padding:36px 0;text-align:center}.contactband h2{color:var(--navy);margin:0 0 8px}.contactband p{color:#626b79;margin:0 0 16px}
+.footer{background:#0b1428;color:#dce2ed;padding:30px 0}.footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer strong{color:var(--gold2)}
+.float-actions{position:fixed;left:16px;bottom:18px;z-index:99;display:flex;flex-direction:column;gap:9px}.float-actions a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:19px;font-weight:bold;box-shadow:0 4px 15px #0003}.float-actions .phone{background:#2368b5}.float-actions .wa{background:#188b58}
+@media(max-width:800px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:58px 0}.headrow{align-items:flex-start}.featuregrid{grid-template-columns:1fr;gap:12px}}
+@media(max-width:520px){.services{grid-template-columns:1fr}.service .photo{height:190px}.brand{font-size:19px}.callhead{font-size:13px;padding:7px 12px}.mainbox{padding:16px}.topline .wrap{justify-content:center}}
+  ]]></b:skin>
+</head>
+<body>
+  <div class='topline'><div class='wrap'><span>خدمات الدهانات والتشطيبات في الرياض</span><span>اتصال وواتساب: 0541330625</span></div></div>
+  <header class='header'><div class='wrap headrow'>
+    <a class='brand' expr:href='data:blog.homepageUrl'>مقاول بوية جوتن بالرياض<small>دهانات • ترميم • تشطيبات</small></a>
+    <a class='callhead' href='tel:0541330625'>اتصل الآن 0541330625</a>
+  </div></header>
+  <nav class='navarea'><div class='wrap'>
+    <b:section id='main-navigation' maxwidgets='1' showaddelement='no'>
+      <b:widget id='PageList1' locked='false' title='صفحات الموقع' type='PageList' version='2'/>
+    </b:section>
+  </div></nav>
+  <b:if cond='data:view.isHomepage'>
+    <section class='hero'><div class='wrap hero-in'>
+      <span class='eyebrow'>تشطيب متقن وعناية بالتفاصيل</span>
+      <h1>دهانات جوتن وتشطيبات داخلية وخارجية بالرياض</h1>
+      <p>خدمات دهان الفلل والشقق والمجالس، وتجديد الدهانات، وأعمال الجبس والحديد والمظلات والسواتر، مع الاهتمام بتجهيز الأسطح وجودة التشطيب.</p>
+      <div class='actions'><a class='btn gold' href='tel:0541330625'>اتصل لطلب معاينة</a><a class='btn outline' href='https://wa.me/966541330625'>تواصل عبر واتساب</a></div>
+    </div></section>
+    <section class='section'><div class='wrap'>
+      <div class='section-head'><span>خدماتنا</span><h2>أقسام وخدمات الموقع</h2><p>اختر الخدمة المطلوبة للاطلاع على الأعمال والمعلومات المتعلقة بها.</p></div>
+      <div class='services'>
+        <article class='service'><div class='photo'><img alt='دهانات داخلية للفلل والمنازل' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-interior-paint-01.jpg'/></div><div class='copy'><h3>قسم الدهانات</h3><p>دهان الفلل والمنازل والشقق والمجالس والأبواب وأرضيات الإيبوكسي.</p><a class='more' href='/search?q=دهانات'>استعرض خدمات الدهانات ←</a></div></article>
+        <article class='service'><div class='photo'><img alt='ترميم وتجديد الدهانات' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-restoration-finish.jpg'/></div><div class='copy'><h3>الترميم والتجديد</h3><p>معالجة عيوب الأسطح وتجديد الدهانات القديمة وإعادة التشطيب.</p><a class='more' href='/search?q=ترميم'>استعرض خدمات الترميم ←</a></div></article>
+        <article class='service'><div class='photo'>صور الجبس بورد تضاف بعد اعتمادها</div><div class='copy'><h3>الجبس والديكورات</h3><p>أسقف معلقة وديكورات جبسية وتجهيز الفواصل والتشطيب.</p><a class='more' href='/search?q=جبس'>استعرض خدمات الجبس ←</a></div></article>
+        <article class='service'><div class='photo'>صور أعمال الحديد المعتمدة</div><div class='copy'><h3>أعمال الحديد</h3><p>بوابات وأبواب وهياكل معدنية ودهان وحماية الأسطح الحديدية.</p><a class='more' href='/search?q=حديد'>استعرض أعمال الحديد ←</a></div></article>
+        <article class='service'><div class='photo'>صور المظلات والسواتر</div><div class='copy'><h3>المظلات والسواتر</h3><p>مظلات السيارات والأحواش وسواتر الخصوصية للمنازل.</p><a class='more' href='/search?q=مظلات'>استعرض المظلات والسواتر ←</a></div></article>
+        <article class='service'><div class='photo'><img alt='تشطيب فيلا ودهانات خارجية' src='https://raw.githubusercontent.com/SabaghRiyadh2026/moalem-jotun-blogger-theme/main/images/imported/jotun-villa-finishing.jpg'/></div><div class='copy'><h3>معرض أعمال الدهانات</h3><p>نماذج من تشطيبات الفلل والدهانات الداخلية والخارجية.</p><a class='more' href='/search?q=دهان'>شاهد الأعمال ←</a></div></article>
+      </div>
+    </div></section>
+    <section class='featureband'><div class='wrap featuregrid'><div><strong>تجهيز قبل الدهان</strong><span>فحص الأسطح والمعالجة والصنفرة</span></div><div><strong>تنسيق الألوان</strong><span>اختيار الدرجات والتشطيبات المناسبة</span></div><div><strong>تواصل مباشر</strong><span>0541330625 — الرياض</span></div></div></section>
+  </b:if>
+  <main class='content-area'><div class='wrap'><div class='mainbox'>
+    <b:section id='main' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='محتوى المدونة' type='Blog' version='2'/>
+    </b:section>
+  </div></div></main>
+  <section class='contactband'><div class='wrap'><h2>هل ترغب في تجديد دهانات منزلك؟</h2><p>تواصل لطلب المعاينة والاستفسار عن الخدمة المناسبة.</p><div class='actions' style='justify-content:center'><a class='btn gold' href='tel:0541330625'>اتصل 0541330625</a><a class='btn' style='background:#188b58;color:white' href='https://wa.me/966541330625'>واتساب</a></div></div></section>
+  <footer class='footer'><div class='wrap'><div><strong>مقاول بوية جوتن بالرياض</strong><div>دهانات وترميم وتشطيبات في الرياض</div></div><div>جميع الحقوق محفوظة © <data:blog.title/></div></div></footer>
+  <div class='float-actions'><a aria-label='اتصال' class='phone' href='tel:0541330625'>☎</a><a aria-label='واتساب' class='wa' href='https://wa.me/966541330625'>W</a></div>
+</body>
+</html>
